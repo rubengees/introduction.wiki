@@ -8,7 +8,7 @@ Add a title to your Slide. If you call both `withTitle()` methods, the last one 
 
 #### withDescription(String description) / withDescription(int descriptionResource)
 
-Add a description to your Slide. You can either have a description or a `Option`. If you use both the last called will be used. If you call both `withDescription()` methods, the last one called is the one that will be used.
+Add a description to your Slide. You can either have a description or an `Option`. If you use both, the last called will be used. If you call both `withDescription()` methods, the last one called is the one that will be used.
 
 #### withImage(int imageResource)
 
@@ -20,7 +20,7 @@ Add a color to your Slide. It will be used as the background of the screen. If y
 
 #### withOption(Option option)
 
-Add an `Option` to your Slide. See the Option wiki page for more info about that.
+Add an `Option` to your Slide. See the [Option](https://github.com/RubenGees/Introduction/wiki/Option) wiki page for more info about that.
 
 #### init(Context context, int position)
 
