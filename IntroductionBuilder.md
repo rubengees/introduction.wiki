@@ -25,7 +25,7 @@ new IntroductionBuilder(this).withSlides(generateSlides()).withIndicatorManager(
 
 ### withPreviousButtonEnabled(boolean enabled)
 
-Enable or disable the "previous"-Button. Note: It will be still possible to move backwards as the user still can scroll thorugh the Slides.
+Enable or disable the "previous"-Button. Note: It will be still possible to move backwards as the user still can scroll through the Slides.
 
 ### withIndicatorEnabled(boolean enabled)
 
@@ -37,7 +37,7 @@ Force a Orientation, disabling the ability to rotate the Device. This is for des
 
 ### withOnSlideChangedListener(IntroductionConfiguration.OnSlideChangedListener onSlideChangedListener)
 
-Add a Listener that captures all moves through the Slides. The listener looks like the followin:
+Add a Listener that captures all moves through the Slides. The listener looks like the following:
 
 ```java
 new IntroductionBuilder(this).withSlides(generateSlides())
@@ -53,7 +53,7 @@ You can use this listener for various purposes. See the Runtime Permissions wiki
 
 ### withPageTransformer(ViewPager.PageTransformer pageTransformer)
 
-Apply a custom PageTransformer to display cool animations. See the classes `DepthpageTransformer` and `ZoomOutPageTransformer` in the sample for working implementations.
+Apply a custom `PageTransformer`` to display cool animations. See the classes `DepthPageTransformer` and `ZoomOutPageTransformer` in the sample for working implementations.
 
 ### introduceMyself()
 
