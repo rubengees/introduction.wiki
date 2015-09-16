@@ -1,4 +1,4 @@
-## Specific implementation details for a Slide
+## Specific implementation details for a Slide ![Slide example](https://raw.githubusercontent.com/RubenGees/Introduction/master/art/slide_example.png)
 
 ### withTitle(String title) / withTitle(int titleResource)
 
