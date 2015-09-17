@@ -10,13 +10,13 @@ public class NumberIndicatorManager extends IndicatorManager {
     @Override
     public View init(@NonNull LayoutInflater inflater, @NonNull ViewGroup parent,
                      int slideAmount) {
-        //We need to implement this
+        //We need to implement this.
         return null;
     }
 
     @Override
     public void select(int position) {
-        //And this also
+        //And this also.
     }
 }
 ```
@@ -50,7 +50,7 @@ public View init(@NonNull LayoutInflater inflater, @NonNull ViewGroup parent,
             false);
     text = (TextView) root.findViewById(R.id.introduction_indicator_number_text);
     this.slideAmount = slideAmount //Save the amount of slides for later.
-    //Don't add the inflated View to the parent here. That will be done for you by the lib
+    //Don't add the inflated View to the parent here. That will be done for you by the lib.
     return root;
 }
 ```
