@@ -15,7 +15,7 @@ The default Style is `Translucent`.
 
 #### withIndicatorManager(IndicatorManager manager)
 
-Use a custom IndicatorManager. See the wiki page for Custom IndicatorManager to see how to implement one.
+Use a custom IndicatorManager. See the wiki page for a [custom IndicatorManager](https://github.com/RubenGees/Introduction/wiki/Custom-IndicatorManager) to see how to implement one.
 Use it like the following:
 
 ```java
