@@ -53,3 +53,5 @@ public void onRequestPermissionsResult(int requestCode, @NonNull String[] permis
     }
 }
 ```
+
+Note: You must build your project with at least sdk 23.
