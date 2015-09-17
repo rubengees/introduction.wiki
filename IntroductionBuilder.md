@@ -49,7 +49,7 @@ new IntroductionBuilder(this).withSlides(generateSlides())
                 }).introduceMyself();
 ```
 
-You can use this listener for various purposes. See the Runtime Permissions wiki page for an example.
+You can use this listener for various purposes. See the [Runtime Permissions](https://github.com/RubenGees/Introduction/wiki/Runtime-Permissions) wiki page for an example.
 
 #### withPageTransformer(ViewPager.PageTransformer pageTransformer)
 
