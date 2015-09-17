@@ -1,5 +1,7 @@
 ### Guide for implementing requests of Runtime Permissions
 
+![Runtime Permissions example](https://raw.githubusercontent.com/RubenGees/Introduction/master/art/runtime_permissions_example.gif)
+
 We will be using the `OnSlideChangedListener` for this. Add it to the [IntroductionBuilder](https://github.com/RubenGees/Introduction/wiki/IntroductionBuilder) like the following:
 
 ```java
