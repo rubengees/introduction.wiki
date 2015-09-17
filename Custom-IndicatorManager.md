@@ -50,7 +50,7 @@ public View init(@NonNull LayoutInflater inflater, @NonNull ViewGroup parent,
             false);
     text = (TextView) root.findViewById(R.id.introduction_indicator_number_text);
     this.slideAmount = slideAmount //Save the amount of slides for later.
-
+    //Don't add the inflated View to the parent here. That will be done for you by the lib
     return root;
 }
 ```
