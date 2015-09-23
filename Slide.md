@@ -12,7 +12,7 @@ Add a description to your Slide. You can either have a description or an `Option
 
 #### withImage(int imageResource)
 
-Add a image to your slide. It can be either one of the through `Drawable` supported image types or a GIF. It will be automatically recognized what you passed.
+Add a image to your slide. It can be any of the through `Drawable` supported image types.
 
 #### withColor(int color) / withColorResource(int colorResource)
 
