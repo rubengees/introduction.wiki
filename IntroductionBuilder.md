@@ -6,10 +6,10 @@ Add your Slides to the Builder. See the Wiki page for Slide to see how to implem
 
 #### withStyle(int style)
 
-Specify the Style to use. There are currently 2 available Styles: `Translucent` and `Fullscreen`. Specify them like the following:
+Specify the Style to use. There are currently 2 available Styles: `TranslucentStyle` and `FullscreenStyle`. Specify them like the following:
 ```java
 new IntroductionBuilder(this).withSlides(generateSlides())
-                .withStyle(IntroductionBuilder.STYLE_FULLSCREEN).introduceMyself();
+                .withStyle(new FullscreenStyle()).introduceMyself();
 ```
 The default Style is `Translucent`.
 
