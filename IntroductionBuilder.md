@@ -37,19 +37,25 @@ Force a Orientation, disabling the ability to rotate the Device. This is for des
 
 #### withOnSlideChangedListener(IntroductionConfiguration.OnSlideChangedListener onSlideChangedListener)
 
-Add a Listener that captures all moves through the Slides. The listener looks like the following:
+Add a Listener that captures all moves through the Slides and one that notifies you, when a Slide was initialized. The listener looks like the following:
 
 ```java
-new IntroductionBuilder(this).withSlides(generateSlides())
-                .withOnSlideChangedListener(new IntroductionConfiguration.OnSlideChangedListener() {
+new IntroductionBuilder(this).withSlides(slides)
+                .withOnSlideListener(new OnSlideListener() {
                     @Override
                     public void onSlideChanged(int from, int to) {
+                        //Do something here
+                    }
+
+                    @Override
+                    protected void onSlideInit(int position, @NonNull TextView title,
+                                               @NonNull ImageView image, @NonNull TextView description) {
                         //Do something here
                     }
                 }).introduceMyself();
 ```
 
-You can use this listener for various purposes. See the [Runtime Permissions](https://github.com/RubenGees/Introduction/wiki/Runtime-Permissions) wiki page for an example.
+You can use this listener for various purposes. See the [Runtime Permissions](https://github.com/RubenGees/Introduction/wiki/Runtime-Permissions) and the [Asynchronous image loading & GIFs](https://github.com/RubenGees/Introduction/wiki/Asynchronous-image-loading-&-GIFs) wiki pages for examples.
 
 #### withPageTransformer(ViewPager.PageTransformer pageTransformer)
 
