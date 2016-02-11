@@ -30,14 +30,14 @@ Notice something? We didn't add images to the Slides, as we will load them later
 new IntroductionBuilder(this).withSlides(generateSlides())
                 .withOnSlideListener(new OnSlideListener() {
                     @Override
-                    protected void onSlideInit(Fragment context, int position, TextView title,
+                    protected void onSlideInit(int position, TextView title,
                                                ImageView image, TextView description) {
                         switch (position) {
                             case 0:
-                                Glide.with(context).load(R.drawable.image1).into(image);
+                                Glide.with(image.getContext()).load(R.drawable.image1).into(image);
                                 break;
                             case 1:
-                                Glide.with(context).load(R.drawable.image2).into(image);
+                                Glide.with(image.getContext()).load(R.drawable.image2).into(image);
                                 break;
                         }
                     }
