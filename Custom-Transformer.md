@@ -135,3 +135,11 @@ public class ColorPageTransformer extends BasePageTransformer {
         }
     }
 }
+```
+
+We can then set the Transformer to our [IntroductionBuilder](https://github.com/rubengees/introduction/wiki/IntroductionBuilder) like so:
+
+```java
+new IntroductionBuilder(this).withSlides(generateSlides())
+                .withPageTransformer(new ColorPageTransformer()).introduceMyself();
+```
