@@ -83,6 +83,7 @@ private List<Slide> generateSlides() {
 
     return result;
 }
+```
 
 Now we can implement the Transformer:
 
